@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+
+  /* Brand tokens extracted directly from the live toam.co.il CSS (:root --color--*)
+     on 2026-07-22 — see phase0-requirements-checklist.md for how these were pulled. */
+  --brand-accent: #00433c; /* --color--accent / --color--text on the live site */
+  --brand-gold: #d3af5c; /* --color--main on the live site */
+  --brand-cream: #e5d9b7; /* frequent section-background tone on the live site */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-brand-accent: var(--brand-accent);
+  --color-brand-gold: var(--brand-gold);
+  --color-brand-cream: var(--brand-cream);
+  --font-sans: var(--font-heebo);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
